@@ -9,7 +9,7 @@ setup(
         ('share/rescue_mission/config', ['config/objectives.json']),
     ],
     install_requires=['setuptools'], zip_safe=True,
-    maintainer='Richard', maintainer_email='richard@example.invalid',
+    maintainer='Jaimie Ngu', maintainer_email='125848887+JaimieSE@users.noreply.github.com',
     description='Persistent mission objectives and evidence, independent of locomotion.',
     license='Apache-2.0',
     entry_points={'console_scripts': [

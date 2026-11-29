@@ -2,7 +2,8 @@
 <package format="3">
   <name>rescue_mission</name><version>0.1.0</version>
   <description>Objective store and mission request interface for robot dog 4.</description>
-  <maintainer email="richard@example.invalid">Richard</maintainer>
+  <maintainer email="125848887+JaimieSE@users.noreply.github.com">Jaimie Ngu</maintainer>
+  <author>Group 8: Jaimie Ngu, Richard, Keming</author>
   <license>Apache-2.0</license>
   <buildtool_depend>ament_python</buildtool_depend>
   <exec_depend>rclpy</exec_depend><exec_depend>std_msgs</exec_depend>
